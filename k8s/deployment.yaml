@@ -20,6 +20,6 @@ spec:
     spec:
       containers:
         - name: hotstar
-          image: 092004973630.dkr.ecr.ap-southeast-1.amazonaws.com/hotstar-repo:v1.14
+          image: 092004973630.dkr.ecr.ap-southeast-1.amazonaws.com/hotstar-repo:v1.15
           ports:
             - containerPort: 80
