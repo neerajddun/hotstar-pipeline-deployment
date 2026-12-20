@@ -28,6 +28,4 @@ Then open `http://localhost:8089`.
 
 ## Screenshots
 
-![Jenkins pipeline](docs/images/jenkins-pipeline.png)
-![Argo CD](docs/images/argocd.png)
-![Application](docs/images/app.png)
+![Application](C:\Users\user\Downloads\app.png)
