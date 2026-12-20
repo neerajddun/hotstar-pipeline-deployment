@@ -28,4 +28,4 @@ Then open `http://localhost:8089`.
 
 ## Screenshots
 
-![Application](C:\Users\user\Desktop\Hotstar.png)
+![Application](Hotstar.png)
